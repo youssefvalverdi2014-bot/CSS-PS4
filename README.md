@@ -1,4 +1,4 @@
-# Counter-Strike: Source for PlayStation 4 🎯
+.# Counter-Strike: Source for PlayStation 4 🎯
 
 **Two legends, finally together: Counter-Strike: Source and PlayStation 4.** The shooter that defined a generation of PC gaming, running natively on the console that defined a generation of living rooms.
 
